@@ -5,117 +5,100 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="x-ua-compatible" content="IE=edge">
 
-<title>全球网络加速服务｜低延迟海外网络连接｜Oumei.tat 欧米伽</title>
-<meta name="description" content="Oumei.tat 欧米伽提供全球网络加速、低延迟节点、流媒体访问优化、游戏加速、ChatGPT与AI工具连接方案。支持月付、年付、按量包，多端客户端与备用入口。">
-<meta name="keywords" content="全球网络加速, 网络加速器, VPN替代方案, 低延迟节点, 海外网络加速, 流媒体访问优化, ChatGPT网络错误, 游戏加速, XBoard">
+<title>全球网络加速服务｜7天免费体验｜Oumei.lat 欧米伽</title>
+<meta name="description" content="Oumei.lat 欧米伽提供全球网络加速、低延迟节点、流媒体访问优化、游戏加速、ChatGPT与AI工具连接方案。新用户注册免费送 7 天体验，多端客户端与备用入口。">
+<meta name="keywords" content="全球网络加速, 网络加速器, VPN替代方案, 低延迟节点, 海外网络加速, 流媒体访问优化, ChatGPT网络错误, 游戏加速, 免费体验, XBoard">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <link rel="canonical" href="https://oumei.lat/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="全球网络加速服务｜低延迟海外网络连接｜Oumei.tat 欧米伽">
-<meta property="og:description" content="面向流媒体、AI工具、游戏低延迟与跨境办公的全球网络加速服务。">
+<meta property="og:title" content="全球网络加速服务｜7天免费体验｜Oumei.lat 欧米伽">
+<meta property="og:description" content="新用户注册免费送 7 天体验，10GB 流量。流媒体、AI工具、游戏低延迟，全球网络加速服务。">
 <meta property="og:url" content="https://oumei.lat/">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="stylesheet" href="/assets/style.css">
 
 <style>
-/* Homepage rich layer: only affects index.html */
-.hero-rich{
-  padding:64px 0 30px;
+/* Homepage promo hero: dark globe hero, only affects index.html */
+.hero-promo{
+  position:relative;
+  overflow:hidden;
+  border-radius:28px;
+  margin:26px 0 10px;
+  padding:52px 44px;
+  background:
+    radial-gradient(900px 480px at 85% -10%,rgba(59,130,246,.28),transparent 60%),
+    radial-gradient(700px 420px at 8% 110%,rgba(37,99,235,.20),transparent 60%),
+    linear-gradient(180deg,#050b1d 0%,#071230 55%,#04081a 100%);
+  border:1px solid rgba(125,211,252,.18);
+  box-shadow:var(--shadow);
   display:grid;
-  grid-template-columns:1.06fr .94fr;
-  gap:34px;
+  grid-template-columns:1.05fr .95fr;
+  gap:28px;
   align-items:center;
 }
-.hero-title{
-  font-size:clamp(40px,6vw,72px);
-  line-height:1.05;
-  letter-spacing:-.055em;
-  margin:16px 0 18px;
+.hero-promo:before{
+  content:"";
+  position:absolute;inset:0;
+  background-image:radial-gradient(rgba(147,197,253,.22) 1px,transparent 1.4px);
+  background-size:26px 26px;
+  opacity:.35;
+  pointer-events:none;
 }
-.hero-title span{
-  background:linear-gradient(90deg,#fff 0%,#dbeafe 38%,#7dd3fc 100%);
+.hero-promo > *{position:relative;z-index:1}
+.promo-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 12px;border-radius:999px;
+  border:1px solid rgba(125,211,252,.35);
+  background:rgba(14,116,144,.25);
+  color:#bae6fd;font-size:13px;font-weight:700;
+}
+.promo-title{
+  font-size:clamp(52px,7.5vw,96px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  margin:18px 0 10px;
+  color:#fff;
+  font-weight:950;
+}
+.promo-title .num{
+  background:linear-gradient(180deg,#7dd3fc 0%,#2563eb 55%,#1d4ed8 100%);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
 }
-.hero-sub{
-  font-size:clamp(17px,2.1vw,21px);
-  color:var(--muted);
-  max-width:760px;
-  margin:0 0 24px;
+.promo-sub{
+  font-size:clamp(16px,2vw,20px);
+  color:#c7d6f2;
+  max-width:560px;
+  margin:0 0 22px;
+  line-height:1.65;
 }
-.hero-actions{
-  display:flex;
-  gap:14px;
-  flex-wrap:wrap;
-  margin:26px 0 16px;
+.promo-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.promo-pills{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.promo-pills span{
+  padding:7px 12px;border-radius:10px;
+  border:1px solid rgba(125,211,252,.22);
+  background:rgba(13,25,49,.72);
+  color:#dbeafe;font-size:13px;font-weight:700;
 }
-.hero-points{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  color:#9fb6dc;
-  font-size:14px;
+.promo-platforms{
+  display:flex;gap:16px;flex-wrap:wrap;
+  color:#8fa8cf;font-size:13px;font-weight:700;
 }
-.hero-panel{
-  position:relative;
-  overflow:hidden;
-  border-radius:28px;
-  padding:24px;
-  background:
-    radial-gradient(circle at 22% 0,rgba(96,165,250,.28),transparent 36%),
-    linear-gradient(180deg,rgba(17,29,53,.86),rgba(8,16,31,.78));
-  border:1px solid rgba(125,211,252,.20);
-  box-shadow:var(--shadow);
+.promo-platforms span{display:inline-flex;align-items:center;gap:6px}
+.globe-wrap{position:relative;width:min(460px,88vw);aspect-ratio:1;margin:0 auto}
+.globe-svg{width:100%;height:100%;display:block;filter:drop-shadow(0 0 42px rgba(59,130,246,.45))}
+.hero-claim{
+  margin:16px 0 0;
+  padding:14px 18px;
+  border:1px solid rgba(253,230,138,.45);
+  background:linear-gradient(180deg,rgba(254,243,199,.14),rgba(254,243,199,.06));
+  border-radius:14px;
+  font-size:15px;line-height:1.7;color:#fde68a;
 }
-.hero-panel:before{
-  content:"";
-  position:absolute;
-  inset:-1px;
-  background:radial-gradient(circle at 80% 16%,rgba(125,211,252,.14),transparent 32%);
-  pointer-events:none;
-}
-.panel-inner{position:relative;z-index:1}
-.status-line{
-  display:flex;justify-content:space-between;gap:12px;align-items:center;
-  padding:14px 16px;border-radius:18px;background:rgba(5,12,25,.56);
-  border:1px solid rgba(255,255,255,.10);margin-bottom:14px
-}
-.live-dot{display:inline-flex;align-items:center;gap:8px;color:#c8f9df;font-weight:800}
-.live-dot i{width:9px;height:9px;border-radius:999px;background:var(--green);box-shadow:0 0 0 7px rgba(53,211,153,.10)}
-.route-map{
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
-  gap:12px;
-  align-items:center;
-  margin:16px 0;
-}
-.route-node{
-  border:1px solid rgba(125,211,252,.18);
-  background:#0d1931;
-  border-radius:18px;
-  padding:16px;
-  text-align:center;
-}
-.route-node strong{display:block;font-size:24px}
-.route-node span{display:block;color:var(--muted2);font-size:13px}
-.route-arrow{font-size:24px;color:var(--brand2)}
-.metrics{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:12px;
-  margin-top:14px;
-}
-.metric{
-  border-radius:18px;
-  padding:15px;
-  background:rgba(255,255,255,.045);
-  border:1px solid rgba(255,255,255,.08);
-}
-.metric b{display:block;font-size:24px;color:#fff}
-.metric span{color:var(--muted2);font-size:12px}
+.hero-claim a{color:#fcd34d;font-weight:800}
 .section{padding:52px 0}
 .section-head{max-width:760px;margin-bottom:24px}
 .section-head p{color:var(--muted);font-size:17px;margin:0}
@@ -134,39 +117,6 @@
   font-size:22px;
   margin-bottom:12px;
 }
-.plan-card{
-  display:flex;
-  flex-direction:column;
-  min-height:100%;
-}
-.plan-tag{
-  width:max-content;
-  padding:5px 11px;
-  border-radius:999px;
-  background:rgba(246,196,83,.13);
-  border:1px solid rgba(246,196,83,.26);
-  color:#ffe5a6;
-  font-weight:900;
-  font-size:12px;
-  margin-bottom:10px;
-}
-.price{
-  font-size:44px;
-  line-height:1;
-  font-weight:950;
-  letter-spacing:-.04em;
-  color:#fff;
-  margin:8px 0 6px;
-}
-.price small{font-size:17px;color:var(--muted);font-weight:750}
-.spec-list{padding-left:0;list-style:none;margin:16px 0 22px}
-.spec-list li{
-  display:flex;
-  gap:10px;
-  margin:9px 0;
-  color:var(--muted);
-}
-.spec-list li:before{content:"✓";color:var(--green);font-weight:950}
 .blog-card{
   display:block;
   min-height:100%;
@@ -190,7 +140,6 @@
   color:#fff;font-weight:950;
   margin-bottom:12px;
 }
-.compare-table{overflow-x:auto}
 .faq-mini details{
   background:rgba(17,29,53,.68);
   border:1px solid rgba(125,211,252,.16);
@@ -216,13 +165,13 @@
   color:var(--muted);
 }
 @media(max-width:900px){
-  .hero-rich{grid-template-columns:1fr;padding-top:42px}
+  .hero-promo{grid-template-columns:1fr;padding:36px 22px}
+  .globe-wrap{order:-1;width:min(320px,80vw)}
   .flow{grid-template-columns:1fr 1fr}
 }
 @media(max-width:620px){
-  .metrics,.route-map,.flow{grid-template-columns:1fr}
-  .route-arrow{transform:rotate(90deg);text-align:center}
-  .hero-actions .btn{width:100%}
+  .flow{grid-template-columns:1fr}
+  .promo-actions .btn{width:100%}
 }
 </style>
 
@@ -233,7 +182,7 @@
     {
       "@type":"Organization",
       "@id":"https://oumei.lat/#organization",
-      "name":"Oumei.tat 欧米伽",
+      "name":"Oumei.lat 欧米伽",
       "url":"https://oumei.lat/",
       "description":"全球网络加速与低延迟跨境连接服务。"
     },
@@ -241,7 +190,7 @@
       "@type":"WebSite",
       "@id":"https://oumei.lat/#website",
       "url":"https://oumei.lat/",
-      "name":"Oumei.tat 欧米伽",
+      "name":"Oumei.lat 欧米伽",
       "publisher":{"@id":"https://oumei.lat/#organization"},
       "inLanguage":"zh-CN"
     },
@@ -252,16 +201,7 @@
       "provider":{"@id":"https://oumei.lat/#organization"},
       "areaServed":"Worldwide",
       "serviceType":"Network acceleration service",
-      "description":"提供跨境低延迟网络优化、多端客户端连接、流媒体访问优化、游戏低延迟与AI工具连接方案。",
-      "offers":{
-        "@type":"OfferCatalog",
-        "name":"Oumei.tat 网络加速套餐",
-        "itemListElement":[
-          {"@type":"Offer","name":"标准弹性计划","price":"12","priceCurrency":"CNY"},
-          {"@type":"Offer","name":"旗舰性价比计划","price":"58","priceCurrency":"CNY"},
-          {"@type":"Offer","name":"弹性无期包","price":"75","priceCurrency":"CNY"}
-        ]
-      }
+      "description":"提供跨境低延迟网络优化、多端客户端连接、流媒体访问优化、游戏低延迟与AI工具连接方案。新用户注册免费送 7 天体验。"
     }
   ]
 }
@@ -271,9 +211,8 @@
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/">Oumei.tat 欧米伽</a>
+    <a class="brand" href="/">Oumei.lat 欧米伽</a>
     <nav class="links">
-      <a href="#plans">套餐</a>
       <a href="#scenarios">场景</a>
       <a href="#guides">教程</a>
       <a href="/pricing.html">价格</a>
@@ -283,54 +222,71 @@
     </nav>
     <div>
       <a class="btn btn-secondary" href="/login.html" target="_blank" rel="noopener">登录</a>
-      <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">注册</a>
+      <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">免费体验</a>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="hero-rich">
+  <section class="hero-promo">
     <div>
-      <span class="kicker">Global Network Acceleration</span>
-      <h1 class="hero-title"><span>全球网络加速服务</span><br>稳定低延迟跨境连接方案</h1>
-      <p class="hero-sub">
-        Oumei.tat 欧米伽面向流媒体、ChatGPT 与 AI 工具、游戏低延迟、远程办公等场景，提供多端可用、套餐灵活、入口清晰的网络连接优化方案。
+      <span class="promo-badge">🌐 全球高速网络 · 企业级加密 · 稳定运行</span>
+      <h1 class="promo-title"><span class="num">7</span>天免费体验</h1>
+      <p class="promo-sub">
+        注册即送 7 天体验套餐，10GB 流量，不用先买套餐。流媒体、ChatGPT 与 AI 工具、游戏低延迟，一条专线全搞定。
       </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">凭受邀码注册</a>
-        <a class="btn btn-secondary" href="/pricing.html">查看套餐价格</a>
-        <a class="btn btn-secondary" href="/blog/">阅读使用教程</a>
+      <div class="promo-actions">
+        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">免费注册，领 7 天体验 →</a>
+        <a class="btn btn-secondary" href="/login.html" target="_blank" rel="noopener">登录</a>
       </div>
-      <div class="hero-points">
-        <span>✓ 月付 / 年付 / 按量包</span>
-        <span>✓ Windows / Android / iOS / macOS</span>
-        <span>✓ 状态页与备用入口</span>
+      <div class="promo-pills">
+        <span>⚡ 高速专线</span>
+        <span>🎬 流媒体解锁</span>
+        <span>🤖 AI 工具直连</span>
+        <span>🎮 游戏低延迟</span>
       </div>
-      <div class="hero-claim" style="margin-top:16px;padding:12px 16px;border:1px solid #fde68a;background:#fffbeb;border-radius:12px;font-size:15px;line-height:1.7;">
+      <div class="promo-platforms">
+        <span>🖥️ Windows</span>
+        <span>🍎 macOS</span>
+        <span>📱 iOS</span>
+        <span>🤖 Android</span>
+      </div>
+      <div class="hero-claim">
         <strong>🎁 登录签到可领体验流量</strong>：注册登录后每天打卡领 2 小时，截图任务发 /领任务 给机器人，完成领一天时长和1GB流量，不用先买套餐。
-        <a href="/login.html" target="_blank" rel="noopener" style="font-weight:700;">去登录签到 →</a>
+        <a href="/login.html" target="_blank" rel="noopener">去登录签到 →</a>
       </div>
     </div>
 
-    <aside class="hero-panel">
-      <div class="panel-inner">
-        <div class="status-line">
-          <strong>服务状态</strong>
-          <span class="live-dot"><i></i> 稳定运行</span>
-        </div>
-        <div class="route-map">
-          <div class="route-node"><strong>CN</strong><span>本地终端</span></div>
-          <div class="route-arrow">→</div>
-          <div class="route-node"><strong>Global</strong><span>优化节点</span></div>
-        </div>
-        <p class="meta">通过多区域节点、线路切换与订阅管理，改善跨境访问中的拥堵、延迟和连接不稳定问题。</p>
-        <div class="metrics">
-          <div class="metric"><b>30+</b><span>拓扑节点</span></div>
-          <div class="metric"><b>4端</b><span>客户端入口</span></div>
-          <div class="metric"><b>24h</b><span>体验保障</span></div>
-        </div>
-      </div>
-    </aside>
+    <div class="globe-wrap" aria-hidden="true">
+      <svg class="globe-svg" viewBox="0 0 400 400" role="img" aria-label="全球网络">
+        <defs>
+          <radialGradient id="earthGrad" cx="35%" cy="30%" r="78%">
+            <stop offset="0%" stop-color="#93c5fd"/>
+            <stop offset="32%" stop-color="#3b82f6"/>
+            <stop offset="68%" stop-color="#1e40af"/>
+            <stop offset="100%" stop-color="#020617"/>
+          </radialGradient>
+          <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="7" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <ellipse cx="200" cy="200" rx="192" ry="62" fill="none" stroke="rgba(125,211,252,.55)" stroke-width="1.5" transform="rotate(-18 200 200)"/>
+        <ellipse cx="200" cy="200" rx="152" ry="48" fill="none" stroke="rgba(125,211,252,.28)" stroke-width="1" transform="rotate(-18 200 200)"/>
+        <circle cx="200" cy="200" r="128" fill="url(#earthGrad)" filter="url(#glow)"/>
+        <g stroke="rgba(147,197,253,.5)" stroke-width="1" fill="none">
+          <ellipse cx="200" cy="200" rx="128" ry="50"/>
+          <ellipse cx="200" cy="200" rx="128" ry="102"/>
+          <ellipse cx="200" cy="200" rx="50" ry="128"/>
+          <ellipse cx="200" cy="200" rx="102" ry="128"/>
+          <line x1="72" y1="200" x2="328" y2="200"/>
+        </g>
+        <ellipse cx="152" cy="138" rx="56" ry="34" fill="rgba(255,255,255,.16)" transform="rotate(-25 152 138)"/>
+        <circle cx="318" cy="118" r="4" fill="#7dd3fc"/>
+        <circle cx="96" cy="288" r="3" fill="#7dd3fc"/>
+        <circle cx="292" cy="292" r="3.5" fill="#38bdf8"/>
+      </svg>
+    </div>
   </section>
 
   <section class="section" id="scenarios">
@@ -362,52 +318,6 @@
     </div>
   </section>
 
-  <section class="section" id="plans">
-    <div class="section-head">
-      <span class="eyebrow">Pricing</span>
-      <h2>三类套餐，适合不同使用频率</h2>
-      <p>短期体验选月付，长期稳定选年付，低频备用选按量包。</p>
-    </div>
-
-    <div class="grid">
-      <article class="card plan-card">
-        <span class="plan-tag">灵活月付</span>
-        <h3>标准弹性计划</h3>
-        <div class="price">12 <small>元/月</small></div>
-        <ul class="spec-list">
-          <li>150GB/月高速额度</li>
-          <li>适合短期体验</li>
-          <li>多端客户端入口</li>
-        </ul>
-        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">注册购买</a>
-      </article>
-
-      <article class="card plan-card">
-        <span class="plan-tag">年度爆款</span>
-        <h3>旗舰性价比计划</h3>
-        <div class="price">58 <small>元/年</small></div>
-        <ul class="spec-list">
-          <li>200GB/月高速额度</li>
-          <li>适合长期稳定使用</li>
-          <li>综合性价比更高</li>
-        </ul>
-        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">受邀注册</a>
-      </article>
-
-      <article class="card plan-card">
-        <span class="plan-tag">按量备用</span>
-        <h3>弹性无期包</h3>
-        <div class="price">75 <small>元/次</small></div>
-        <ul class="spec-list">
-          <li>500GB总量</li>
-          <li>用完为止</li>
-          <li>适合低频备用</li>
-        </ul>
-        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">购买按量包</a>
-      </article>
-    </div>
-  </section>
-
   <section class="section">
     <div class="section-head">
       <span class="eyebrow">How it Works</span>
@@ -417,7 +327,7 @@
     <div class="flow">
       <article class="card flow-step"><h3>搜索进入</h3><p>用户通过 Google/Bing 搜索 VPN替代、Netflix卡顿、ChatGPT网络错误等问题进入Blog。</p></article>
       <article class="card flow-step"><h3>阅读教程</h3><p>Blog解释原因与排查方法，并通过内链导向 FAQ、状态页和价格页。</p></article>
-      <article class="card flow-step"><h3>选择套餐</h3><p>Pricing 页面承接价格型关键词，帮助用户选择月付、年付或按量包。</p></article>
+      <article class="card flow-step"><h3>选择套餐</h3><p>Pricing 页面承接价格型关键词，帮助用户选择适合的套餐。</p></article>
       <article class="card flow-step"><h3>XBoard转化</h3><p>最终跳转到 XBoard 完成注册、购买、订阅导入和客户端使用。</p></article>
     </div>
   </section>
@@ -465,26 +375,6 @@
 
   <section class="section">
     <div class="section-head">
-      <span class="eyebrow">Comparison</span>
-      <h2>套餐快速对比</h2>
-      <p>对比表可以增强用户决策，也能让搜索引擎更清楚理解价格和套餐信息。</p>
-    </div>
-    <div class="card compare-table">
-      <table>
-        <thead>
-          <tr><th>套餐</th><th>价格</th><th>额度</th><th>适合人群</th><th>入口</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>标准弹性计划</td><td>12元/月</td><td>150GB/月</td><td>短期体验、轻量用户</td><td><a href="/pricing.html">查看</a></td></tr>
-          <tr><td>旗舰性价比计划</td><td>58元/年</td><td>200GB/月</td><td>长期使用、预算敏感</td><td><a href="/pricing.html">查看</a></td></tr>
-          <tr><td>弹性无期包</td><td>75元/次</td><td>500GB总量</td><td>低频备用、不想续费</td><td><a href="/pricing.html">查看</a></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-head">
       <span class="eyebrow">FAQ</span>
       <h2>新用户常见问题</h2>
       <p>更完整的问题可以进入 FAQ 页面查看。</p>
@@ -495,8 +385,8 @@
         <p>进入XBoard后台复制订阅链接，根据设备选择客户端，导入订阅并更新节点后即可连接。</p>
       </details>
       <details>
-        <summary>应该选哪个套餐？</summary>
-        <p>短期体验选月付，长期使用选年付，低频备用选按量包。</p>
+        <summary>免费体验怎么领？</summary>
+        <p>新用户注册后自动送 7 天体验套餐，10GB 流量，不用先买套餐。体验期内每天打卡 +2 小时，截图任务集满再送 1 天 + 1GB。</p>
       </details>
       <details>
         <summary>节点延迟高怎么办？</summary>
@@ -509,10 +399,10 @@
   <section class="section">
     <div class="cta-rich">
       <span class="kicker">Start Now</span>
-      <h2>从SEO首页进入，跳转XBoard完成注册与购买</h2>
-      <p>这个首页负责承接自然搜索用户，XBoard负责账户、套餐、支付、订阅和客户端使用。两层分离后，既能提升搜索收录，又不影响原有面板业务。</p>
+      <h2>先免费体验 7 天，觉得好用再买</h2>
+      <p>注册即送 7 天体验套餐，10GB 流量。套餐和价格在价格页和面板里看，首页不写死，随时改都不用动首页。</p>
       <div class="hero-actions" style="justify-content:center">
-        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">持受邀码注册</a>
+        <a class="btn btn-primary" href="/register.html" target="_blank" rel="noopener">免费注册，领 7 天体验</a>
         <a class="btn btn-secondary" href="/pricing.html">查看套餐价格</a>
         <a class="btn btn-secondary" href="/blog/">阅读教程</a>
       </div>
@@ -522,7 +412,7 @@
 
 <footer>
   <div class="wrap">
-    <p>© 2026 Oumei.tat 欧米伽. SEO静态站负责自然搜索引流，注册、支付与订阅管理由XBoard面板完成。 <a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a> · <a href="/disclaimer.html">免责声明</a></p>
+    <p>© 2026 Oumei.lat 欧米伽. SEO静态站负责自然搜索引流，注册、支付与订阅管理由XBoard面板完成。 <a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a> · <a href="/disclaimer.html">免责声明</a></p>
     <p>
       <a href="/">首页</a> ·
       <a href="/pricing.html">套餐价格</a> ·
